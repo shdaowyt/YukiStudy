@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07070b">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="YukiStudy">
+<title>YukiStudy</title>
+<meta name="claude:search" content="A personal study app like Quizlet with flashcard sets, spaced repetition, practice tests, notes, mind maps, a math lab with a graphing calculator, a planner, a pomodoro timer and a daily streak. Dark theme with neon pink and electric blue glows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="boot"><div class="bootin"><div class="brand">YukiStudy</div><div class="bootbar"><i></i></div><p class="tiny dim" style="margin-top:10px">Opening your diary…</p></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d9a"/><stop offset="1" stop-color="#3db8ff"/></linearGradient>
+<linearGradient id="srg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d9a"/><stop offset="1" stop-color="#3db8ff"/></linearGradient>
+</defs></svg>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="#today" aria-label="YukiStudy home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3.5"/><path d="M8.5 7h7M8.5 11h7M8.5 15h4"/></svg>YukiStudy</a>
+    <button class="sbtn" data-act="search" aria-label="Search everything (Ctrl+K)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Search</span><span class="kbd">Ctrl K</span></button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="sidefoot"><a class="stkpill" id="stkpill" href="#today" aria-label="Streak"></a><span id="pillslot"></span><button class="ptog" id="ptog" data-act="petals" aria-pressed="false" title="Falling sakura petals"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4-3-7-6.5-7-10.5C5 6.9 7.9 4 11 4l1 2.2L13 4c3.1 0 6 2.9 6 6.5 0 4-3 7.5-7 10.5z" fill="currentColor"/></svg><span>Sakura petals</span><i></i></button><span class="sync" id="sync"><i></i><span>Loading…</span></span><button class="bkbtn" data-act="backup" title="Backup &amp; restore">Backup &amp; restore</button></div>
+  </aside>
+  <main id="main"></main>
+</div>
+<canvas id="petals" aria-hidden="true"></canvas>
+<div id="study" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
